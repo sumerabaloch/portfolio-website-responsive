@@ -1,12 +1,14 @@
-import axios from "axios";
+const API_URL = "http://localhost:5006/api/contact";
 
-const API = axios.create({
-  baseURL: "http://localhost:5006/api",
-  headers: {
-    "Content-Type": "application/json",
-  },
-});
+export const sendContactMessage = async (formData) => {
+  const response = await fetch(API_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    credentials: "include", // IMPORTANT (because backend uses cookies)
+    body: JSON.stringify(formData)
+  });
 
-export const sendContactMessage = (data) => {
-  return API.post("/contact", data);
+  return response.json();
 };

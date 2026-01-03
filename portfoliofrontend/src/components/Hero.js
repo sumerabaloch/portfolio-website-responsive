@@ -79,7 +79,7 @@ const Hero = () => {
             <div className="code-animation">
               <span>{'{'}</span>
               <span className="code-line">const developer = {'{'}</span>
-              <span className="code-line indent">name: "John",</span>
+              <span className="code-line indent">name: "sumera",</span>
               <span className="code-line indent">skills: ["React", "Node", "MongoDB"]</span>
               <span className="code-line">{'}'}</span>
               <span>{'}'}</span>

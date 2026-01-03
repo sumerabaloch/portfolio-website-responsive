@@ -31,9 +31,12 @@ const Contact = () => {
     setStatus({ type: '', message: '' });
 
     try {
-      const response = await axios.post(
-        'http://localhost:5003/api/contact',
-        formData
+      await axios.post(
+        'http://localhost:5006/api/contact',
+        formData,
+        {
+          withCredentials: true
+        }
       );
 
       setStatus({
